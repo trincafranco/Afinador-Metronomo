@@ -5,7 +5,9 @@
 
     <application
         android:allowBackup="true"
-        android:label="StudioTuner"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:label="Afinador/Metrónomo"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.NoActionBar">
         <activity
